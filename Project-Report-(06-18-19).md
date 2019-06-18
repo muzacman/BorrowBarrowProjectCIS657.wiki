@@ -1,4 +1,4 @@
-The link to our application is [right here ](https://docs.google.com/document/d/120Gp9SOc2OwvnDHFdhJmY2G9NXFH7zQRJlq2FM-cYV4/edit)
+The link to our project report is [right here ](https://docs.google.com/document/d/120Gp9SOc2OwvnDHFdhJmY2G9NXFH7zQRJlq2FM-cYV4/edit)
 
 For those who cannot access it, the following is the report as it is on the drive:
 
