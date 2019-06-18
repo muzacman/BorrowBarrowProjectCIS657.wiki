@@ -8,7 +8,7 @@ For the innovation requirement, we decided to improve upon an existing app idea.
 
 **Base Requirements:**
 
-	For these requirements, we decided to utilize Firebase by Google as well as a UITableView in order to display information to our users. The table would display the items that they own and are willing to lend out and the Firebase part would help store the user’s information so that it will persist between sessions. We also implemented multiple screens as we needed to allow the user to not only add items to their shed, but also edit them as well. As a result, we have a screen for each of those actions. The UI we ended up creating is simple and responsive so the user can navigate between screens quite easily as well as reach the destination screen within a few taps.
+For these requirements, we decided to utilize Firebase by Google as well as a UITableView in order to display information to our users. The table would display the items that they own and are willing to lend out and the Firebase part would help store the user’s information so that it will persist between sessions. We also implemented multiple screens as we needed to allow the user to not only add items to their shed, but also edit them as well. As a result, we have a screen for each of those actions. The UI we ended up creating is simple and responsive so the user can navigate between screens quite easily as well as reach the destination screen within a few taps.
 
 **Mobile Backend Integration Requirements:**
 	
@@ -17,11 +17,11 @@ We managed to integrate with Google Firebase with our app. We used Google’s au
 
 **Network Integration Requirements:**
 	
-	For our app, we decided to make use of the EventKit API that Apple provides. The API allows us to obtain data from calendars and reminders, both of which can be stored onto iCloud. The app will automatically create a reminder provided the option is toggled to do so. When the user lends out an item, the app will obtain the user’s default calendar that their reminders use and will create a reminder informing the user when the item is going to be returned and from who. We also attempted to have the app delete the appropriate reminder once the item was either returned or deleted from the toolshed. Unfortunately, we did not have enough time to get it working and the reminders will remain as is. 
+For our app, we decided to make use of the EventKit API that Apple provides. The API allows us to obtain data from calendars and reminders, both of which can be stored onto iCloud. The app will automatically create a reminder provided the option is toggled to do so. When the user lends out an item, the app will obtain the user’s default calendar that their reminders use and will create a reminder informing the user when the item is going to be returned and from who. We also attempted to have the app delete the appropriate reminder once the item was either returned or deleted from the toolshed. Unfortunately, we did not have enough time to get it working and the reminders will remain as is. 
 
 **Advanced Platform Integration Requirement:**
 
-	For this requirement, we decided that the camera would be best suited for our app and its purpose. Since our app is meant to be a way for people to keep track of the items they have loaned out, it would be beneficial if they had a picture of their items on their list so they can identify them much quicker. We use the camera whenever the user decides to add an item or a friend to their list and touch the “Camera” button. This will prompt for the user’s permission to access the camera and if granted, will open up the camera and allow the user to take a picture and use it for their listing.
+For this requirement, we decided that the camera would be best suited for our app and its purpose. Since our app is meant to be a way for people to keep track of the items they have loaned out, it would be beneficial if they had a picture of their items on their list so they can identify them much quicker. We use the camera whenever the user decides to add an item or a friend to their list and touch the “Camera” button. This will prompt for the user’s permission to access the camera and if granted, will open up the camera and allow the user to take a picture and use it for their listing.
 
 **Deployment Requirement:**
 
